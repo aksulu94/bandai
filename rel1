@@ -278,7 +278,7 @@ function selectPassengers() {
         clearInterval(chk);
         
         // Delay 5.0s - 6.0s before clicking proceed/submit
-        await sleep(RD(5000, 6000));
+        await sleep(RD(3500, 4500));
 
         const submitBtn = document.querySelector('button[type="submit"]:not([disabled])');
         if (submitBtn && isVisible(submitBtn)) {
